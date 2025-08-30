@@ -4,6 +4,9 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   runtimeConfig: {
     mongoUri: process.env.NUXT_MONGO_URI
+  },
+  nitro: {
+    preset: "netlify"
   }
 })
 
